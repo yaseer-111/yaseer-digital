@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-LIVE-DOMAIN.com/sitemap.xml
+Sitemap: https://yaseerdigital.netlify.app/sitemap.xml
